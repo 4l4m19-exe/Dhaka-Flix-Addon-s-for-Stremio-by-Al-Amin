@@ -1,0 +1,17 @@
+{
+  "name": "dhakaflix-bridge",
+  "version": "2.1.4",
+  "private": true,
+  "description": "Self-hosted Stremio add-on for authorized DhakaFlix HTTP directory sources",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/source.js && node --check src/directory.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18.17" },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
